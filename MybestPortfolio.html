@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+        footer {
+        justify-content: space-around;
+        display: flex;
+        padding: 20px;
+        background-color: darkslategray;
+        color: white;
+        text-align: center;
+    }
+
+    .FooterP {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+    .footerUL {
+        list-style-type: none;
+        padding: 0;
+    }
+    
+    li {
+        margin-bottom: 8px;
+    }
+
+    .column {
+        width: 27%;
+    }
+            .navbar {
+        background-color: rgb(133, 39, 133);
+        padding: 10px 20px;
+        border: 4px solid rgb(69, 4, 82);
+        text-align: center;
+        justify-content: space-between;
+        background-size: contain;
+        background-blend-mode: hard-light;
+        text-align: center;
+        display: flex;
+        position: sticky;
+        width: 100%;
+    }
+
+    .navlist {
+        display: flex;
+    }
+
+    .navlist li {
+        margin-right: 20px;
+        font-size: 28px;
+    }
+
+    .navlist li a {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        padding: 12px 16px;
+        font-size: 24px;
+    }
+
+    .navlist li a:hover {
+        background-color: purple;
+        border-radius: 4px;
+    }
+
+    
+        .content-container {
+            display: flex;
+            flex: 1;
+        }
+        aside {
+            background-color: mediumpurple;
+            width: 200px;
+            padding: 15px;
+            border-right: lightgrey solid 20px;
+        }
+        main {
+            flex: 1;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header><h1>Parallel Designs</h1></header>
+    <nav class="navbar">
+        <ul class="navlist">
+    
+            <li><a href="About.html">About us</a></li>
+            <li><a href="#Service">Services</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li><a href="#Feedback">Feedback</a></li>
+        </ul>
+    </nav>
+    <div class="content-container">
+        <aside ><h1 style="text-align: center;">Projects</h1>
+            <ul style="text-decoration: none;
+                color: white;
+                font-weight: bold;
+                padding: 1px 16px;
+                font-size: 24px;
+                text-align: left;">
+            <li><a href="CuisinesRemiganed.Html">CuisineInfo</a></li>
+            <li><a href="Rectangle.html">Rectangle</a></li>
+            <li><a href="Spinner.Html">Spinnyy</a></li>
+            <li><a href="Portfolio.Html">Tiger and Lion</a></li>
+        </ul></aside>
+
+
+        <main><p><H1>Hi there!</H1>
+        <p style="font-size: 24px;">Im <span style="font-weight: bolder; color: indigo;">Ihaan</span>, <br>
+            a web developer based in Bangladesh.
+            I am a passionate web developer with experience in creating responsive and user-friendly websites. My portfolio
+            showcases a variety of projects that demonstrate my skills in HTML, CSS, JavaScript, and various web development
+            frameworks. I also take pride in my ability to create visually appealing and functional websites that meet the needs
+            of my clients. Feel free to explore my work and get in touch!</p> <br></p></main>
+    </div>
+    <footer>
+        
+        <div class="column">
+            <p class="FooterP">Company &#128509;</p>
+            <ul class="footerUL">
+                <li>About Us</li>
+                <li>Careers</li>
+                <li>Investors</li>
+                <li>Privacy Policy</li>
+            </ul>
+        </div>
+    <div class="column">
+        <p class="FooterP">Learn &#128214;</p>
+        <ul class="footerUL">
+            <li>Algorithms</li>
+            <li>Data Structures</li>
+            <li>Languages</li>
+            <li>CS Subjects</li>
+            <li>Video Tutorials</li>
+        </ul>
+    </div>
+
+    <div class="column">
+        <p class="FooterP">Practice &#128394; </p>
+        <ul class="footerUL">
+            <li>Company-Wise</li>
+            <li>Topic-Wise</li>
+            <li>Contests</li>
+            <li>Subjective Questions</li>
+        </ul>
+    </div>
+</footer>
+</body>
+</html>
